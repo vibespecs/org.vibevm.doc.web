@@ -25,7 +25,7 @@
 !vibevm/vibepacks/org.vibevm.ai-native/**
 
 # ── The site package ───────────────────────────────────────────────────
-!vibevm/vibepacks/org.vibevm.doc/web/v1.0.12/**
+!vibevm/vibepacks/org.vibevm.doc/web/v1.0.16/**
 
 # ── The checkout the render reads as its second source ─────────────────
 # The project's own card and text, the specifications its citations
@@ -54,10 +54,10 @@
 **/node_modules
 **/target
 **/.git
-vibevm/vibepacks/org.vibevm.doc/web/v1.0.12/site/dist
-vibevm/vibepacks/org.vibevm.doc/web/v1.0.12/site/dist-embedded
-vibevm/vibepacks/org.vibevm.doc/web/v1.0.12/site/server
-vibevm/vibepacks/org.vibevm.doc/web/v1.0.12/site/server-embedded
-vibevm/vibepacks/org.vibevm.doc/web/v1.0.12/site/test-results
-vibevm/vibepacks/org.vibevm.doc/web/v1.0.12/test-results
-vibevm/vibepacks/org.vibevm.doc/web/v1.0.12/tmp
+vibevm/vibepacks/org.vibevm.doc/web/v1.0.16/site/dist
+vibevm/vibepacks/org.vibevm.doc/web/v1.0.16/site/dist-embedded
+vibevm/vibepacks/org.vibevm.doc/web/v1.0.16/site/server
+vibevm/vibepacks/org.vibevm.doc/web/v1.0.16/site/server-embedded
+vibevm/vibepacks/org.vibevm.doc/web/v1.0.16/site/test-results
+vibevm/vibepacks/org.vibevm.doc/web/v1.0.16/test-results
+vibevm/vibepacks/org.vibevm.doc/web/v1.0.16/tmp
